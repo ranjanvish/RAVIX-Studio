@@ -1,4 +1,4 @@
-var HUB_URL = 'http://127.0.0.1:17841';
+var HUB_URL = 'http://127.0.0.1:17843';
 var logBox = document.getElementById('logBox'), projBox = document.getElementById('projBox'), badge = document.getElementById('statusBadge');
 // The hub can respond while Premiere's scripting thread is still busy.
 var ravixHubOnline = false, ravixLastEval = 0, ravixEvalStarted = 0;

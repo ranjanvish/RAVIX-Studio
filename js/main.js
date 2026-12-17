@@ -14,7 +14,7 @@
             evalScript: function (s, cb) { window.__adobe_cep__.evalScript(s, cb); },
             getSystemPath: function () { return window.__adobe_cep__.getSystemPath("extension"); }
         } : null);
-    var HUB_URL = "http://127.0.0.1:17841";
+    var HUB_URL = "http://127.0.0.1:17843";
 
 
     // Get full disk path of premiere_god_v7.jsx inside the CEP extension folder for self-healing
@@ -158,7 +158,7 @@
 // RAVIX Omniscient Cortex v9.0.0 integration
 // =============================================================================
 // RAVIX STUDIO v9.0.0 — CEP PANEL SYNCHRONOUS 0ms BRIDGE & BIN TELEPATHY
-// Bundle ID: com.ravix.studio | Local Hub: http://127.0.0.1:17841
+// Bundle ID: com.ravix.studio | Local Hub: http://127.0.0.1:17843
 // =============================================================================
 
 
@@ -166,7 +166,7 @@
     "use strict";
 
 
-    var HUB_BASE_URL = "http://127.0.0.1:17841";
+    var HUB_BASE_URL = "http://127.0.0.1:17843";
     var csInterface = (typeof CSInterface !== "undefined") ? new CSInterface() : null;
     var isPollingActive = false;
     var lastBinSyncTimestamp = 0;
@@ -273,7 +273,7 @@
 
 
         xhr.onerror = function () {
-            updateStudioHudStatus("WAITING FOR RAVIX HUB (17841)...");
+            updateStudioHudStatus("WAITING FOR RAVIX HUB (17843)...");
             scheduleNext(600);
         };
 
